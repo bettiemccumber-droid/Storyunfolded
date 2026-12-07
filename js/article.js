@@ -78,7 +78,10 @@ document.addEventListener('DOMContentLoaded', async function() {
     const categoryLabel = article.categoryLabel || article.category;
 
     document.getElementById('articleHeader').innerHTML = `
-        <span class="category">${categoryLabel}</span>
+        <div class="card-labels">
+            <span class="category">${categoryLabel}</span>
+            ${disclosureBadgeHtml(article)}
+        </div>
         <h1>${article.title}</h1>
         <p class="meta">
             <i class="far fa-calendar"></i> ${formatDate(article.date, article.locale)}
@@ -105,10 +108,13 @@ function renderArticleChrome(article, ui) {
     ).slice(0, 3);
 
     document.getElementById('relatedArticles').innerHTML = relatedArticles.map(a => `
-        <article class="post-card">
+        <article class="post-card${a.disclosure ? ' post-card--sponsored' : ''}">
             <img src="${a.image}" alt="${a.title}">
             <div class="card-content">
-                <span class="category">${a.categoryLabel || a.category}</span>
+                <div class="card-labels">
+                    <span class="category">${a.categoryLabel || a.category}</span>
+                    ${disclosureBadgeHtml(a)}
+                </div>
                 <h3>${a.title}</h3>
                 <p class="meta"><i class="far fa-calendar"></i> ${formatDate(a.date, article.locale)}</p>
                 <a href="/${getArticlePath(a)}" class="read-more">${ui.readMore} <i class="fas fa-arrow-right"></i></a>
@@ -121,7 +127,7 @@ function renderArticleChrome(article, ui) {
         <div class="post-item">
             <img src="${a.image}" alt="${a.title}">
             <div>
-                <h4><a href="/${getArticlePath(a)}">${a.title}</a></h4>
+                <h4>${disclosureBadgeHtml(a)} <a href="/${getArticlePath(a)}">${a.title}</a></h4>
                 <p class="meta"><i class="far fa-calendar"></i> ${formatDate(a.date, article.locale)}</p>
             </div>
         </div>
@@ -305,7 +311,7 @@ function getCategoryDisplayName(category, lang) {
 function getArticleUi(article) {
     if (article.lang === 'ja' || article.locale === 'ja-JP') {
         return {
-            minRead: '6分で読めます',
+            minRead: '8分で読めます',
             readMore: '続きを読む',
             shareHeading: 'この記事をシェア',
             relatedHeading: '関連記事',

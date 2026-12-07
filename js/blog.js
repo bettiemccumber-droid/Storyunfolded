@@ -89,10 +89,13 @@ document.addEventListener('DOMContentLoaded', async function() {
         }
 
         articlesGrid.innerHTML = articlesToShow.map(article => `
-            <article class="post-card">
+            <article class="post-card${article.disclosure ? ' post-card--sponsored' : ''}">
                 <img src="${article.image}" alt="${article.title}">
                 <div class="card-content">
-                    <span class="category">${article.categoryLabel || article.category}</span>
+                    <div class="card-labels">
+                        <span class="category">${article.categoryLabel || article.category}</span>
+                        ${disclosureBadgeHtml(article)}
+                    </div>
                     <h3>${article.title}</h3>
                     <p class="meta"><i class="far fa-calendar"></i> ${formatDate(article.date)}</p>
                     <p>${article.excerpt}</p>
@@ -173,7 +176,7 @@ document.addEventListener('DOMContentLoaded', async function() {
             <div class="post-item">
                 <img src="${article.image}" alt="${article.title}">
                 <div>
-                    <h4><a href="/${getArticlePath(article)}">${article.title}</a></h4>
+                    <h4>${disclosureBadgeHtml(article)} <a href="/${getArticlePath(article)}">${article.title}</a></h4>
                     <p class="meta"><i class="far fa-calendar"></i> ${formatDate(article.date)}</p>
                 </div>
             </div>
