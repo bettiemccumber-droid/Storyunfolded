@@ -109,7 +109,10 @@ function renderArticleChrome(article, ui) {
 
     document.getElementById('relatedArticles').innerHTML = relatedArticles.map(a => `
         <article class="post-card${a.disclosure ? ' post-card--sponsored' : ''}">
-            <img src="${a.image}" alt="${a.title}">
+            <div class="post-card-media">
+                <img src="${a.image}" alt="${a.title}">
+                ${disclosureBadgeHtml(a, 'disclosure-badge--corner')}
+            </div>
             <div class="card-content">
                 <div class="card-labels">
                     <span class="category">${a.categoryLabel || a.category}</span>

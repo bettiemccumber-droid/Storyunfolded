@@ -90,7 +90,10 @@ document.addEventListener('DOMContentLoaded', async function() {
 
         articlesGrid.innerHTML = articlesToShow.map(article => `
             <article class="post-card${article.disclosure ? ' post-card--sponsored' : ''}">
-                <img src="${article.image}" alt="${article.title}">
+                <div class="post-card-media">
+                    <img src="${article.image}" alt="${article.title}">
+                    ${disclosureBadgeHtml(article, 'disclosure-badge--corner')}
+                </div>
                 <div class="card-content">
                     <div class="card-labels">
                         <span class="category">${article.categoryLabel || article.category}</span>

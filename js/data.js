@@ -784,11 +784,11 @@ const articles = [
         content: `
             <aside class="disclosure-notice" role="note">
                 <span class="disclosure-badge">PR</span>
-                <p>この記事は広告を含みます。文中のリンクから予約ページへ移動します。表示はステマ規制に沿ったものです。</p>
+                <p><strong>広告を含む記事です。</strong>文中のリンクから予約ページへ移動します。ステマ規制に沿い、最初に明示しています。</p>
             </aside>
 
             <p>去年の12月18日、残業のあと「まだあるでしょ」と思ってスーパーに寄った。三段の棚は空で、残っていたのは小さめの二段だけ。海老は丸まっていて、黒豆は元日の昼にはなくなった。母は何も言わなかった。重箱を空にしていく手が、ただ早かった。あれ以来、年末に走って買うのはやめた。</p>
-            <p>今年の「裏ワザ」は、裏でもワザでもない。人気の箱は、12月の広告を見てから探すと配送枠が先に埋まる。やることは、予約が動き出す週に人数を決めて、届く日を先に押さえることだけだ。私は<a class="affiliate-link affiliate-link--inline" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">早期予約の一覧</a>から見た。</p>
+            <p>今年の「裏ワザ」は、裏でもワザでもない。人気の箱は、12月の広告を見てから探すと配送枠が先に埋まる。やることは、予約が動き出す週に人数を決めて、届く日を先に押さえることだけだ。私は<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">早期予約の一覧</a>から見た。</p>
 
             <h2>「早め」は、12月に入ってからではない</h2>
             <p>周りがまだクリスマスの話をしているうちに動かないと、去年と同じになる。2026年は<strong>11月27日</strong>の週、通販の予約ページが入れ替わっていた。その夜、食卓のメモに人数を書いた。実家に帰る自分、弟夫婦、子ども二人。大人4人、子ども2人。二段では、また昼で黒豆が終わる。</p>
@@ -797,17 +797,17 @@ const articles = [
 
             <figure class="article-image lifestyle lifestyle-editorial">
                 <img src="images/skynet/osechi-three-tier.jpg" alt="梅の枝と重箱が並ぶ、和のおせち三段">
-                <figcaption>三段を並べて見ると、昼と夜で何が残るかが想像しやすい。</figcaption>
+                <figcaption>三段を並べて見ると、昼と夜で何が残るかが想像しやすい。<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">同じタイプの三段</a>を一覧で開いて比べた。</figcaption>
             </figure>
 
             <h2>欲しい箱は、表紙の華やかさより人数で決める</h2>
             <p>去年失敗したのは、海老の写真だけ見て二段を選んだことだ。見栄えはする。量は足りない。今年は先に「元日の昼と夜、2日の昼まで持たせる」と書いた。そうすると候補は、三段か、品数の多い二段に絞れる。</p>
             <p>和だけの重箱も、洋食が混ざった箱もある。子どもが栗きんとんを残す家なら、肉や海老が多い方が食卓に残りにくい。うちは逆で、母が黒豆と伊達巻を先に取る。写真でその二つが端に追いやられていないかを見る。</p>
-            <p><a class="affiliate-cta" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">スカイネットの通販</a>だと、段数の違う箱を夜のうちに比べられた。画面を左右に行き来しながら、母に「三段で頼む」とだけ送った。返事は「了解」だった。短い。</p>
+            <p><a class="affiliate-cta" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">スカイネットの通販で段数を比べる</a>と、夜のうちに候補を二つに落とせる。画面を左右に行き来しながら、母に「三段で頼む」とだけ送った。返事は「了解」だった。短い。</p>
 
             <figure class="article-image lifestyle">
                 <img src="images/skynet/osechi-lobster.jpg" alt="重箱の中央に伊勢海老を置いたおせちの寄り">
-                <figcaption>寄りで見ると、海老の大きさと、隣の黒豆や数の子の量が分かる。</figcaption>
+                <figcaption>寄りで見ると、海老の大きさと、隣の黒豆や数の子の量が分かる。迷いが出たら<a class="affiliate-link affiliate-link--underline" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">寄りの写真をもう一度見る</a>。</figcaption>
             </figure>
 
             <h2>集合写真だけでは、届いた大きさは分からない</h2>
@@ -817,13 +817,13 @@ const articles = [
 
             <figure class="article-image lifestyle lifestyle-editorial">
                 <img src="images/skynet/osechi-three-boxes.jpg" alt="海老、あわび、ローストビーフが入った三段のおせち">
-                <figcaption>和洋が混ざる箱は、子どもが残しにくい品が多いかをここで見る。</figcaption>
+                <figcaption>和洋が混ざる箱は、子どもが残しにくい品が多いかをここで見る。<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">和洋ミックスの箱</a>も同じ画面で並べられる。</figcaption>
             </figure>
 
             <h2>届く日は、年末の自分の予定に合わせる</h2>
             <p>12月30日着にすると、私はまだ仕事で受け取れない年がある。今年は28日か29日。冷蔵で置ける前提で、帰宅が早い日の枠を選ぶ。届く日を選べない商品は、候補から外した。</p>
             <p>支払いの前に、段数と届く日をもう一度見る。これだけだ。クーポンを掘るより、欠品の前に枠を押さえる方が効いた。ポイントが付く買い方は、店頭の値引きとは別なので、自分の支払い方に合わせて見ている。</p>
-            <p>荷物の受け取りは、玄関先の短い会話で終わる年もある。だからこそ、枠を間違えると後が重い。<a class="affiliate-link affiliate-link--underline" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">在庫と配送日を確認する</a>画面を、私は二度見た。</p>
+            <p>荷物の受け取りは、玄関先の短い会話で終わる年もある。だからこそ、枠を間違えると後が重い。<a class="affiliate-link affiliate-link--underline" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">在庫と配送日を確認する</a>画面を、私は二度見た。迷った日は<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">届く日の選択肢</a>だけ先に押さえた。</p>
 
             <div class="article-image-row">
                 <figure class="article-image lifestyle">
@@ -832,7 +832,7 @@ const articles = [
                 </figure>
                 <figure class="article-image lifestyle">
                     <img src="images/skynet/osechi-two-tier.jpg" alt="赤い布の上に置いた二段のおせちと屠蘇器">
-                    <figcaption>二段でも品数が多ければ候補に残す。人数が先、段数はあと。</figcaption>
+                    <figcaption>二段でも品数が多ければ候補に残す。人数が先、段数はあと。<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">二段の候補</a>も同じ手順で見た。</figcaption>
                 </figure>
             </div>
 
@@ -948,7 +948,12 @@ function slugifyTitle(title) {
  * @param {{ disclosure?: string }} article - Article record
  * @returns {string}
  */
-function disclosureBadgeHtml(article) {
+/**
+ * @param {{ disclosure?: string }} article - Article record
+ * @param {string} [extraClass] - Optional modifier class
+ * @returns {string}
+ */
+function disclosureBadgeHtml(article, extraClass) {
     if (!article || !article.disclosure) {
         return '';
     }
@@ -956,7 +961,8 @@ function disclosureBadgeHtml(article) {
     if (!label) {
         return '';
     }
-    return `<span class="disclosure-badge" aria-label="Advertisement">${label}</span>`;
+    const cls = extraClass ? `disclosure-badge ${extraClass}` : 'disclosure-badge';
+    return `<span class="${cls}" aria-label="Advertisement">${label}</span>`;
 }
 
 /**
