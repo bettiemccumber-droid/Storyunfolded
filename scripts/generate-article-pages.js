@@ -50,12 +50,15 @@ if (!fs.existsSync(outDir)) {
 }
 
 const slugs = titles.map((title) => slugifyTitle(title));
-const NOTINO_UK_SLUG = 'notino-ua-perfumes-and-cosmetics-online-when-the-mall-runs-out-of-patience';
+const KEEP_CUSTOM_SLUGS = new Set([
+    'notino-ua-perfumes-and-cosmetics-online-when-the-mall-runs-out-of-patience',
+    'prepare-early-this-year-how-to-actually-get-a-popular-osechi'
+]);
 
 console.log(`Wrote ${slugs.length} files under article/`);
 slugs.forEach((slug, i) => {
     const outPath = path.join(outDir, `${slug}.html`);
-    if (slug === NOTINO_UK_SLUG && fs.existsSync(outPath)) {
+    if (KEEP_CUSTOM_SLUGS.has(slug) && fs.existsSync(outPath)) {
         console.log(`  skip (keep custom): article/${slug}.html`);
         return;
     }

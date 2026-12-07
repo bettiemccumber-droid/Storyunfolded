@@ -767,7 +767,71 @@ const articles = [
             <p>Наступного разу знову почну з одного перевіреного товару — дезодорант, міцелярну воду чи парфум, який уже замовляла раніше. Другу позицію додам у той самий кошик на <a class="affiliate-link" href="https://admin.rewardoo.com/track/5a2dHj9uVd5caP_aK8KOPyd_ajHFUPrV4usMGS7C1naSGPb3cijRRO1WPwPSJrLC6SnPiGTuO7DdbbDqnakiAiwW4j0joE7qBoIatn1YMYO866H_bk_c?url=https%3A%2F%2Fwww.notino.ua%2F" target="_blank" rel="noopener noreferrer">Notino</a> і подивлюся, чи підходить мені термін доставки. На цьому все.</p>
         `
     }
-];
+,
+    {
+        id: 19,
+        slug: "prepare-early-this-year-how-to-actually-get-a-popular-osechi",
+        lang: "ja",
+        locale: "ja-JP",
+        title: "今年は早めに準備！人気のおせちを確実に手に入れるための裏ワザ",
+        category: "Home & Living",
+        categoryLabel: "暮らし",
+        keywords: "おせち, 早期予約, おせち通販, 三段重, お正月, スカイネット",
+        date: "2026-11-27",
+        image: "images/skynet/osechi-three-tier.jpg",
+        excerpt: "去年は12月18日に走って、欲しかった重箱はもうなかった。今年は11月27日の週に人数と届く日を先に決めて、写真で中身を見てから予約する。",
+        content: `
+            <p><strong>PR</strong>　この記事には広告が含まれます。文中のリンクから予約ページへ移動します。</p>
+            <p>去年の12月18日、残業のあと「まだあるでしょ」と思ってスーパーに寄った。三段の棚は空で、残っていたのは小さめの二段だけ。海老は丸まっていて、黒豆は元日の昼にはなくなった。母は何も言わなかった。重箱を空にしていく手が、ただ早かった。あれ以来、年末に走って買うのはやめた。</p>
+            <p>今年の「裏ワザ」は、裏でもワザでもない。人気の箱は、12月の広告を見てから探すと配送枠が先に埋まる。やることは、予約が動き出す週に人数を決めて、届く日を先に押さえることだけだ。</p>
+
+            <h2>「早め」は、12月に入ってからではない</h2>
+            <p>周りがまだクリスマスの話をしているうちに動かないと、去年と同じになる。2026年は11月27日の週、通販の予約ページが入れ替わっていた。その夜、食卓のメモに人数を書いた。実家に帰る自分、弟夫婦、子ども二人。大人4人、子ども2人。二段では、また昼で黒豆が終わる。</p>
+            <p>最初に開いたのは<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">おせちの早期予約</a>の一覧だ。店頭のチラシより、段数と品数と届く日が同じ画面にある方が、私には判断が早い。平日の夜にデパートへは行けない。</p>
+
+            <figure class="article-image lifestyle lifestyle-editorial">
+                <img src="images/skynet/osechi-three-tier.jpg" alt="梅の枝と重箱が並ぶ、和のおせち三段">
+                <figcaption>三段を並べて見ると、昼と夜で何が残るかが想像しやすい。</figcaption>
+            </figure>
+
+            <h2>欲しい箱は、表紙の華やかさより人数で決める</h2>
+            <p>去年失敗したのは、海老の写真だけ見て二段を選んだことだ。見栄えはする。量は足りない。今年は先に「元日の昼と夜、2日の昼まで持たせる」と書いた。そうすると候補は、三段か、品数の多い二段に絞れる。</p>
+            <p>和だけの重箱も、洋食が混ざった箱もある。子どもが栗きんとんを残す家なら、肉や海老が多い方が食卓に残りにくい。うちは逆で、母が黒豆と伊達巻を先に取る。写真でその二つが端に追いやられていないかを見る。<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">スカイネットの通販</a>だと、段数の違う箱を夜のうちに比べられた。</p>
+
+            <figure class="article-image lifestyle">
+                <img src="images/skynet/osechi-lobster.jpg" alt="重箱の中央に伊勢海老を置いたおせちの寄り">
+                <figcaption>寄りで見ると、海老の大きさと、隣の黒豆や数の子の量が分かる。</figcaption>
+            </figure>
+
+            <h2>集合写真だけでは、届いた大きさは分からない</h2>
+            <p>全体の写真はきれいでも、一切れの厚さまでは写らない。私は寄りの写真で、海老の胴、数の子、伊達巻の巻きを見る。金の飾りより、皿の上で存在感があるかの方が、うちには関係がある。</p>
+            <p>届いてから「思ったより小さい」は、もう取り換えが間に合わない。予約の前に<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">料理の写真</a>を何枚か開く。面倒だけど、去年の空いた重箱よりはましだ。</p>
+
+            <figure class="article-image lifestyle lifestyle-editorial">
+                <img src="images/skynet/osechi-three-boxes.jpg" alt="海老、あわび、ローストビーフが入った三段のおせち">
+                <figcaption>和洋が混ざる箱は、子どもが残しにくい品が多いかをここで見る。</figcaption>
+            </figure>
+
+            <h2>届く日は、年末の自分の予定に合わせる</h2>
+            <p>12月30日着にすると、私はまだ仕事で受け取れない年がある。今年は28日か29日。冷蔵で置ける前提で、帰宅が早い日の枠を選ぶ。届く日を選べない商品は、候補から外した。</p>
+            <p>支払いの前に、段数と届く日をもう一度見る。これだけだ。クーポンを掘るより、欠品の前に枠を押さえる方が効いた。ポイントが付く買い方は、店頭の値引きとは別なので、自分の支払い方に合わせて見ている。</p>
+
+            <div class="article-image-row">
+                <figure class="article-image lifestyle">
+                    <img src="images/skynet/osechi-compartments.jpg" alt="九つの仕切りに入ったおせちの中身">
+                    <figcaption>仕切りごとに品目が見える写真だと、子ども用と大人用のバランスが取りやすい。</figcaption>
+                </figure>
+                <figure class="article-image lifestyle">
+                    <img src="images/skynet/osechi-two-tier.jpg" alt="赤い布の上に置いた二段のおせちと屠蘇器">
+                    <figcaption>二段でも品数が多ければ候補に残す。人数が先、段数はあと。</figcaption>
+                </figure>
+            </div>
+
+            <h2>今年、カートに入れる前のメモ</h2>
+            <p>人数を先に書く。三段を候補に残す。海老と黒豆の寄りを見る。届く日は28日か29日。この四つをやってから入れる。</p>
+            <p>「必ず残っている」とまでは言わない。人気の枠は埋まる。ただ、11月のうちに<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">在庫と配送日を確認する</a>と、12月18日に棚の前で立ち尽くすよりはマシだ。予約は<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">skynet-c.jp</a>で進めた。母には「今年は早めに頼んだ」とだけ送った。返事は「海老、去年より大きいか」だった。届いたら、写真を送る。</p>
+        `
+    }];
 
 // Products Data
 const products = [
@@ -837,7 +901,7 @@ const products = [
 const categories = [
     { name: "Technology", count: 5, slug: "technology" },
     { name: "Fashion", count: 3, slug: "fashion" },
-    { name: "Home & Living", count: 3, slug: "home" },
+    { name: "Home & Living", count: 4, slug: "home" },
     { name: "Beauty", count: 3, slug: "beauty" },
     { name: "Fitness", count: 2, slug: "fitness" },
     { name: "Travel", count: 3, slug: "travel" }

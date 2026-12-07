@@ -273,6 +273,16 @@ const CATEGORY_LABELS_UK = {
     travel: 'Подорожі'
 };
 
+/** @type {Record<string, string>} */
+const CATEGORY_LABELS_JA = {
+    technology: 'テクノロジー',
+    fashion: 'ファッション',
+    home: '暮らし',
+    beauty: 'ビューティー',
+    fitness: 'フィットネス',
+    travel: '旅行'
+};
+
 /**
  * @param {{ slug: string, name: string }} category - Category record
  * @param {string | undefined} lang - Article language code
@@ -282,6 +292,9 @@ function getCategoryDisplayName(category, lang) {
     if (lang === 'uk' && CATEGORY_LABELS_UK[category.slug]) {
         return CATEGORY_LABELS_UK[category.slug];
     }
+    if (lang === 'ja' && CATEGORY_LABELS_JA[category.slug]) {
+        return CATEGORY_LABELS_JA[category.slug];
+    }
     return category.name;
 }
 
@@ -290,6 +303,19 @@ function getCategoryDisplayName(category, lang) {
  * @returns {object} UI copy for article chrome (share labels, sidebar, etc.)
  */
 function getArticleUi(article) {
+    if (article.lang === 'ja' || article.locale === 'ja-JP') {
+        return {
+            minRead: '6分で読めます',
+            readMore: '続きを読む',
+            shareHeading: 'この記事をシェア',
+            relatedHeading: '関連記事',
+            recentHeading: '最近の記事',
+            categoriesHeading: 'カテゴリー',
+            languageName: '日本語',
+            ogLocale: 'ja_JP',
+            keywordsSuffix: 'おせち, 早期予約, お正月'
+        };
+    }
     if (article.lang === 'uk' || article.locale === 'uk-UA') {
         return {
             minRead: '5 хв читання',
@@ -339,7 +365,10 @@ function applyArticlePageUi(article, ui) {
     });
 
     if (article.lang === 'uk' || article.locale === 'uk-UA') {
-        applyUkArticleShellLabels();
+        applyLocalizedNav(UK_NAV_LABELS, 'Відкрити меню');
+    }
+    if (article.lang === 'ja' || article.locale === 'ja-JP') {
+        applyLocalizedNav(JA_NAV_LABELS, 'メニューを開く');
     }
 }
 
@@ -352,20 +381,31 @@ const UK_NAV_LABELS = {
     'contact.html': 'Контакти'
 };
 
+/** @type {Record<string, string>} */
+const JA_NAV_LABELS = {
+    'index.html': 'ホーム',
+    'blog.html': 'ブログ',
+    'products.html': '商品',
+    'about.html': 'このサイトについて',
+    'contact.html': 'お問い合わせ'
+};
+
 /**
- * Localize header nav on legacy English article shells when the article is Ukrainian.
+ * Replace English nav labels on the shared article shell.
+ * @param {Record<string, string>} labels - Filename to label
+ * @param {string} menuLabel - Accessible name for the menu button
  */
-function applyUkArticleShellLabels() {
+function applyLocalizedNav(labels, menuLabel) {
     document.querySelectorAll('.nav-menu a[href]').forEach((link) => {
         const href = link.getAttribute('href') || '';
         const file = href.split('?')[0].split('#')[0];
-        if (UK_NAV_LABELS[file]) {
-            link.textContent = UK_NAV_LABELS[file];
+        if (labels[file]) {
+            link.textContent = labels[file];
         }
     });
     const menuToggle = document.querySelector('.mobile-menu-toggle');
     if (menuToggle) {
-        menuToggle.setAttribute('aria-label', 'Відкрити меню');
+        menuToggle.setAttribute('aria-label', menuLabel);
     }
 }
 
