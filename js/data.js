@@ -913,6 +913,120 @@ const articles = [
             <p>None of this replaces your own clinician when something is urgent or complicated. It does remove the particular American hobby of postponing care until anxiety invents a new excuse. For me, the win was smaller and more practical: I finished on a Tuesday what I had been avoiding since spring.</p>
             <p>If that sounds like your tab still open in the background, start where I did—on <a class="affiliate-link" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">shamelesscare.com</a>—and decide only the next step, not your entire health biography. When you are ready to go back, <a class="affiliate-cta" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">open Shameless Care again</a> and keep it as ordinary as ordering groceries.</p>
         `
+    },
+    {
+        id: 21,
+        slug: "i-stopped-treating-prop-firm-challenges-like-final-exams",
+        lang: "en",
+        locale: "en-US",
+        title: "I Stopped Treating Prop Firm Challenges Like Final Exams",
+        category: "Technology",
+        categoryLabel: "Technology",
+        disclosure: "PR",
+        keywords: "Instant Funding, prop firm, no evaluation, funded trader, Instant Funding Pro, PR",
+        date: "2026-11-16",
+        image: "images/instantfunding/banner.webp",
+        excerpt: "[PR] I used to treat every prop challenge like a timed exam. Instant Funding's no-evaluation path made me rethink the waiting—and the nerves—before I could trade a funded account.",
+        content: `
+            <aside class="disclosure-notice" role="note">
+                <span class="disclosure-badge">PR</span>
+                <p><strong>This article includes advertising.</strong> Links may take you to Instant Funding. Trading involves risk of loss. This is not financial advice.</p>
+            </aside>
+
+            <p>For two years my trading notebook looked like a study guide. Profit targets. Minimum days. Consistency rules written in red. Every prop-firm challenge felt like a final exam I had already failed once in my head. I would pass the rules on paper and still hesitate on the chart because the clock—and the drawdown—felt louder than my setup.</p>
+            <p>In mid-November a trader in a Discord I rarely open dropped a link to <a class="affiliate-link" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">Instant Funding</a>. The pitch was blunt: a no-evaluation prop firm. No multi-week gauntlet before you touch a funded-style account. I was skeptical. Prop marketing is loud. I still opened the page.</p>
+
+            <h2>What "no evaluation" changed in my head</h2>
+            <p>I am not saying evaluation challenges are useless. Some traders like the filter. I was the opposite type: I spent more energy managing the challenge calendar than managing risk. Instant Funding's flagship Instant Funding Pro and Lite accounts are built around skipping that exam layer—no simulated profit target to "pass," no daily drawdown silo on the Instant Funding path, scaling that can stretch toward $1.28M if you actually earn the steps.</p>
+            <p>That framing mattered more than the discount codes flashing on the homepage. I finally had a reason to ask a simpler question: can I trade my rules without treating the next thirty days like midterms?</p>
+
+            <figure class="article-image lifestyle lifestyle-editorial">
+                <img src="images/instantfunding/banner.webp" alt="Instant Funding promotional banner from the official site">
+                <figcaption>The site leads with funded access, not another multi-phase syllabus. I started on the <a class="affiliate-link" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">Instant Funding homepage</a> before comparing account types.</figcaption>
+            </figure>
+
+            <h2>I compared the account modes before I touched size</h2>
+            <p>Instant Funding is not one product. There is Instant Funding Pro and Lite for traders who want the no-evaluation lane. There are One-Phase style challenges if you prefer a prove-then-pay structure. There is IF Micro for smaller starting balances. Platforms include MetaTrader 5, cTrader, and Match-Trader—enough that I did not have to relearn my entire stack overnight.</p>
+            <p>My rule that night was boring on purpose. I opened <a class="affiliate-cta" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">instantfunding.com</a>, ignored the seasonal banners for ten minutes, and only wrote down: account mode, max drawdown, profit split, payout timing. Everything else was noise until those four lines made sense.</p>
+
+            <figure class="article-image lifestyle">
+                <img src="images/instantfunding/dashboard.png" alt="Instant Funding learning dashboard screenshot">
+                <figcaption>Dashboard and education blocks sit next to the buy flow—useful if you are returning to prop rules after a break. I used them as a checklist, not a promise.</figcaption>
+            </figure>
+
+            <h2>The loyalty layer is optional; the risk math is not</h2>
+            <p>PlusPoints, add-ons, and 80%–90% profit-split upgrades are easy to chase. I left them alone on the first pass. What I cared about was the drawdown logic: stay inside max loss, understand when a "smart" drawdown lock kicks in after you bank roughly 5% on the Instant Funding path, and remember that payouts are a process—not a vibe.</p>
+            <p>If you are new to prop firms, read the rules twice. If you have failed challenges before, read them three times. The soft part of this story is the marketing tone; the hard part is still your risk per trade.</p>
+
+            <figure class="article-image lifestyle lifestyle-editorial">
+                <img src="images/instantfunding/loyalty-cards.webp" alt="Instant Funding loyalty and PlusPoints card visuals">
+                <figcaption>Loyalty cards look polished. I treated them as a second decision—after I understood the account I actually wanted on <a class="affiliate-link affiliate-link--underline" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">Instant Funding</a>.</figcaption>
+            </figure>
+
+            <h2>What I told myself on November 16</h2>
+            <p>I did not need another motivational thread. I needed a cleaner on-ramp. Instant Funding's no-evaluation positioning removed the exam metaphor that had been wrecking my patience. Whether that fits you depends on your strategy and your tolerance for rule-bound capital—not on a blog post.</p>
+            <p>If you are stuck in challenge limbo the way I was, start with the product map on <a class="affiliate-link" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">instantfunding.com</a>, pick one account mode, and write the four rule lines before you size up. When you are ready to look again, <a class="affiliate-cta" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">open Instant Funding</a> and keep the decision as quiet as a Tuesday chart review.</p>
+        `
+    },
+    {
+        id: 22,
+        slug: "funded-account-payouts-without-the-mystery-calendar",
+        lang: "en",
+        locale: "en-US",
+        title: "Funded Account Payouts Without the Mystery Calendar",
+        category: "Technology",
+        categoryLabel: "Technology",
+        disclosure: "PR",
+        keywords: "Instant Funding, prop firm payouts, weekly payout, scaling, MT5, cTrader, PR",
+        date: "2026-12-03",
+        image: "images/instantfunding/profit-payouts.webp",
+        excerpt: "[PR] After the account decision comes the boring question: when can you actually request a payout? Here is how Instant Funding's cadence and scaling read when you strip out the hype.",
+        content: `
+            <aside class="disclosure-notice" role="note">
+                <span class="disclosure-badge">PR</span>
+                <p><strong>This article includes advertising.</strong> Links may take you to Instant Funding. Trading involves risk of loss. This is not financial advice.</p>
+            </aside>
+
+            <p>By early December I was less interested in "can I get funded" and more interested in "what happens after the first green week." Prop firm Twitter loves origin stories. It is quieter about payout calendars, scaling steps, and the moment your max drawdown behavior changes after you lock in profit.</p>
+            <p>That is the week I went back to <a class="affiliate-link" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">Instant Funding</a> with a narrower lens: payout timing, platforms, and how account size can grow if you hit the firm's scaling gates—not another rewrite of the homepage slogan.</p>
+
+            <h2>Payouts are a schedule, not a surprise</h2>
+            <p>On Instant Funding accounts, the first payout window opens roughly 14 days after your first trade. After that, the rhythm settles into weekly requests once you have placed a new trade in the next cycle. The site walks through a plain example: start January 1, first withdrawal around January 15, then every seven days after a fresh trade. I copied that into my notes the same way I copy broker session times.</p>
+            <p>There is also a practical gate many people skim past: you generally need to lock in "smart" drawdown by reaching about 5% profit before payout requests make sense on the Instant Funding path. That is not a motivational target. It is a rule. I liked that it was written as a rule.</p>
+
+            <figure class="article-image lifestyle lifestyle-editorial">
+                <img src="images/instantfunding/profit-payouts.webp" alt="Instant Funding profit and payouts visual">
+                <figcaption>Payout messaging on the official site is easier to follow when you ignore promo banners and read the cadence line by line. I kept the <a class="affiliate-link" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">payout overview</a> open next to my risk sheet.</figcaption>
+            </figure>
+
+            <h2>Platforms first, then account size</h2>
+            <p>I trade best when the platform feels boring. Instant Funding supports MetaTrader 5, cTrader, and Match-Trader. That list let me stay on MT5 for the first funded-style account instead of learning a new UI under pressure. Size came second: the Instant Funding lineup stretches across small starter balances up through six-figure notions, with scaling that can double after 10% profit steps toward a $1.28M cap on the flagship track.</p>
+            <p>If you are comparing firms this week, open <a class="affiliate-cta" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">Instant Funding's account builder</a> and select platform before you fall in love with a headline balance. Wrong platform, right size is still a bad week.</p>
+
+            <div class="article-image-row">
+                <figure class="article-image lifestyle">
+                    <img src="images/instantfunding/platforms-mt5.webp" alt="MetaTrader 5 platform option at Instant Funding">
+                    <figcaption>MT5 is one of the supported platforms—my default for execution habits I already trust.</figcaption>
+                </figure>
+                <figure class="article-image lifestyle">
+                    <img src="images/instantfunding/platforms-ctrader.webp" alt="cTrader platform option at Instant Funding">
+                    <figcaption>cTrader sits beside MT5 if that is already your workspace.</figcaption>
+                </figure>
+            </div>
+
+            <h2>Add-ons and PlusPoints after the basics</h2>
+            <p>Profit split starts around 80% and can move to 90% with an add-on. PlusPoints kick back toward future purchases. Home+ style extras show up in the product family if you want more structure around the core account. None of that replaces the max drawdown number. I added add-ons only after I could recite the drawdown and payout rules without looking at the page.</p>
+            <p>Seasonal codes change. Rules matter longer than codes. If a discount expires tomorrow, the drawdown still does not.</p>
+
+            <figure class="article-image lifestyle lifestyle-editorial">
+                <img src="images/instantfunding/home-plus.webp" alt="Instant Funding Home Plus product visual">
+                <figcaption>Extra product lanes exist if you want them. I treated <a class="affiliate-link affiliate-link--underline" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">Home+ and add-ons</a> as optional, not required for a first serious attempt.</figcaption>
+            </figure>
+
+            <h2>A December checklist I actually used</h2>
+            <p>Write the payout cadence. Confirm platform. Confirm max drawdown and what happens after ~5% locked profit. Decide whether you want Instant Funding Pro/Lite or a One-Phase style path. Only then look at size and discounts on <a class="affiliate-link" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">instantfunding.com</a>.</p>
+            <p>That is the unglamorous half of prop trading—and the half that kept me from buying the wrong account twice. If you are in the same December mood, <a class="affiliate-cta" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">review Instant Funding again</a> with the calendar open, not the hype reel.</p>
+        `
     }
 ];
 
@@ -982,7 +1096,7 @@ const products = [
 
 // Categories with counts
 const categories = [
-    { name: "Technology", count: 5, slug: "technology" },
+    { name: "Technology", count: 7, slug: "technology" },
     { name: "Fashion", count: 3, slug: "fashion" },
     { name: "Home & Living", count: 4, slug: "home" },
     { name: "Beauty", count: 3, slug: "beauty" },
