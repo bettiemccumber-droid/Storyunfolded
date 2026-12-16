@@ -842,7 +842,79 @@ const articles = [
             <p>「必ず残っている」とまでは言わない。人気の枠は埋まる。ただ、11月のうちに動くと、12月18日に棚の前で立ち尽くすよりはマシだ。予約は<a class="affiliate-link" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">skynet-c.jp</a>で進めた。同じ一覧を、もう一度だけ見返すなら<a class="affiliate-cta" href="https://www.linkbux.com/track/e983T3Vw6Rgg47LpuK7mmDmPbqbxQS_a_b8R0hH2B907yuby_becSpJYL0PFJn_amiTxD9arK1Ug3Yo_c?url=https%3A%2F%2Fskynet-c.jp%2F%3Futm_source%3Daffiliate%26utm_medium%3Daccesstrade%26utm_campaign%3Dsepteni" target="_blank" rel="noopener noreferrer sponsored">おせち予約ページを開く</a>。</p>
             <p>元日の朝、重箱の蓋を開ける音は短い。その短さのために、11月の夜を一時間使う。それが、今年の私のやり方だ。</p>
         `
-    }];
+    },
+    {
+        id: 20,
+        slug: "sexual-health-between-meetings-what-shameless-care-actually-felt-like",
+        lang: "en",
+        locale: "en-US",
+        title: "Sexual Health Between Meetings: What Shameless Care Actually Felt Like",
+        category: "Fitness",
+        categoryLabel: "Fitness",
+        disclosure: "PR",
+        keywords: "Shameless Care, STI testing, sexual health, DoxyPEP, ED medication online, discreet care, PR",
+        date: "2026-12-08",
+        image: "images/shamelesscare/sti-testing.webp",
+        excerpt: "[PR] I kept postponing a clinic visit until an ordinary Tuesday. Shameless Care turned testing and follow-up into something I could finish between emails—quietly, without a waiting-room performance.",
+        content: `
+            <aside class="disclosure-notice" role="note">
+                <span class="disclosure-badge">PR</span>
+                <p><strong>This article includes advertising.</strong> Links may take you to Shameless Care. This is not medical advice—talk with a clinician about what is right for you.</p>
+            </aside>
+
+            <p>For months I treated sexual health like a browser tab I refused to close. I knew I should get tested. I also knew the clinic near me meant taking a half day, rehearsing what I would say at the front desk, and hoping nobody from work walked in. So I did what a lot of people do: I waited for a "better week."</p>
+            <p>The better week never arrived. What arrived was a Tuesday afternoon with a gap between calls. A friend had mentioned <a class="affiliate-link" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">Shameless Care</a>—online STI testing and prescription sexual-health care without the subscription treadmill. I opened the site more out of curiosity than courage. Twenty minutes later I had started something I had been delaying since spring.</p>
+
+            <h2>The part that usually stops people is not the science</h2>
+            <p>Most of us already know why testing matters. The friction is logistics and shame. Waiting rooms are public. Paperwork is awkward. Appointments collide with jobs that do not pause for "personal stuff."</p>
+            <p>What I liked about <a class="affiliate-link" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">shamelesscare.com</a> was how little theater it asked for. The language on the homepage is blunt in a good way: fun, safe, shame-free—and no forced subscription for the basics I was looking at. I was not shopping for a lifestyle brand. I wanted a clear path for testing, and options if a clinician later decided medication made sense.</p>
+
+            <figure class="article-image lifestyle lifestyle-editorial">
+                <img src="images/shamelesscare/sti-testing.webp" alt="Shameless Care at-home STI testing kit packaging">
+                <figcaption>At-home testing is the entry point for a lot of people who freeze at the clinic door. I started by comparing <a class="affiliate-link" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">STI testing options</a> on their site.</figcaption>
+            </figure>
+
+            <h2>What I actually ordered—and what I did not pretend to know</h2>
+            <p>I am not a doctor. I did not invent a treatment plan for myself. I ordered a testing kit because I needed answers, not vibes. The packaging looked like something you could leave on a kitchen counter without explaining it to a roommate—discreet enough that the hard part stayed private.</p>
+            <p>While I waited for results, I scrolled the rest of the catalog out of habit. There is DoxyPEP for people whose clinicians recommend post-exposure prevention. There are ED medications. There are other sexual-health prescriptions that sit behind an intake, not a one-click miracle button. That structure mattered to me. The site sells access and convenience; it does not replace a medical conversation.</p>
+            <p>If you are comparing paths, start on the <a class="affiliate-cta" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">Shameless Care homepage</a> and pick the lane that matches what you actually need—testing first, or a clinician-guided Rx path—rather than collecting products you are not ready for.</p>
+
+            <figure class="article-image lifestyle">
+                <img src="images/shamelesscare/doxypep.webp" alt="Shameless Care DoxyPEP product presentation">
+                <figcaption>DoxyPEP is one of the prevention options listed alongside testing. Whether it is appropriate is a clinician call—I only noted that <a class="affiliate-link affiliate-link--underline" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">prevention and testing live in the same place</a>.</figcaption>
+            </figure>
+
+            <h2>ED care without the late-night ad spiral</h2>
+            <p>A separate friend—different story, same hesitation—had been cycling through sketchy late-night ads for erectile dysfunction pills. What he wanted was boring: a legitimate evaluation and medication that arrived in ordinary packaging. That is closer to how <a class="affiliate-link" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">Shameless Care's ED pathway</a> reads than the spam folder versions of the same topic.</p>
+            <p>I am not going to pretend I tried every product on the page. I can say the framing felt adult: prices listed, categories clear, and the pitch aimed at people who are tired of whispering. For him, that tone was half the battle.</p>
+
+            <figure class="article-image lifestyle lifestyle-editorial">
+                <img src="images/shamelesscare/ed-meds.webp" alt="Shameless Care erectile dysfunction medication packaging">
+                <figcaption>ED care shows up as a normal product category, not a punchline. That alone is why some people finally click through to <a class="affiliate-link" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">browse ED options</a>.</figcaption>
+            </figure>
+
+            <h2>Bundles for people who hate doing this twice</h2>
+            <p>There are duo and trio-style kits if you already know you want testing plus related care in one pass. I did not need the full stack on day one. Still, seeing bundled options made the site feel built for adults who plan ahead—not only for people in a panic after one weekend.</p>
+            <p>The combination that stuck with me was simpler: test when you mean to test, then follow clinician guidance instead of improvising from a forum thread. If you are the planning type, the <a class="affiliate-link" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">duo-style kits</a> are worth a glance so you are not placing three separate orders later.</p>
+
+            <div class="article-image-row">
+                <figure class="article-image lifestyle">
+                    <img src="images/shamelesscare/duo-kit.webp" alt="Shameless Duo kit packaging">
+                    <figcaption>Duo kits sit next to individual products—useful if you already know your lane.</figcaption>
+                </figure>
+                <figure class="article-image lifestyle">
+                    <img src="images/shamelesscare/brand-story.webp" alt="Shameless Care brand visual from the official site">
+                    <figcaption>Official site imagery leans calm and direct rather than clinical fluorescent.</figcaption>
+                </figure>
+            </div>
+
+            <h2>What I tell people who are still stalling</h2>
+            <p>If you are waiting for confidence, you may wait forever. Confidence showed up after I had a process, not before. Mine looked like this: open <a class="affiliate-link affiliate-link--underline" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">Shameless Care</a>, choose testing if that is the gap, complete the intake honestly, and treat results as information—not a character judgment.</p>
+            <p>None of this replaces your own clinician when something is urgent or complicated. It does remove the particular American hobby of postponing care until anxiety invents a new excuse. For me, the win was smaller and more practical: I finished on a Tuesday what I had been avoiding since spring.</p>
+            <p>If that sounds like your tab still open in the background, start where I did—on <a class="affiliate-link" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">shamelesscare.com</a>—and decide only the next step, not your entire health biography. When you are ready to go back, <a class="affiliate-cta" href="https://link.collabglow.com/t/46490jnCBvOu4iXqUn6vhRMSTNq34vgRKma2MbQuqqnTiDiKl10Rk8r_aTwduToKf69iU1Zo4QCjLyYePtDvAItBQOdVHrjnRNWYL2Kds?url=https%3A%2F%2Fshamelesscare.com%2F" target="_blank" rel="noopener noreferrer sponsored">open Shameless Care again</a> and keep it as ordinary as ordering groceries.</p>
+        `
+    }
+];
 
 // Products Data
 const products = [
@@ -914,7 +986,7 @@ const categories = [
     { name: "Fashion", count: 3, slug: "fashion" },
     { name: "Home & Living", count: 4, slug: "home" },
     { name: "Beauty", count: 3, slug: "beauty" },
-    { name: "Fitness", count: 2, slug: "fitness" },
+    { name: "Fitness", count: 3, slug: "fitness" },
     { name: "Travel", count: 3, slug: "travel" }
 ];
 
