@@ -940,6 +940,7 @@ const articles = [
             <p>I can follow a trading plan. What wrecks me is when the firm adds a second plan on top: hit X% in Y days, keep wins "consistent," do not hold over the weekend unless the FAQ says you can. Half my losses were not bad entries. They were me sizing up because the calendar looked mean.</p>
             <p>Instant Funding's Instant Funding Pro and Lite accounts are the no-evaluation lane. No profit target you have to "pass" before you are treated like a funded trader. No separate daily drawdown bucket on that path—the max loss is the thing you watch. They talk about scaling toward $1.28M if you actually earn the steps. I did not take the big number seriously on night one. I took the missing day counter seriously.</p>
             <p>There are still One-Phase challenges if you like prove-then-pay. There is IF Micro if you want a smaller fee and a smaller sting. I am not allergic to challenges. I am allergic to pretending another thirty-day syllabus will fix my risk habits.</p>
+            <p>I also checked the FAQ once for weekend holding and news rules, then stopped. Past me would have opened six comparison threads and ended up more confused. This time I wanted one firm, one mode, one set of numbers I could recite without a spreadsheet.</p>
 
             <h2>I wrote four lines on a sticky note</h2>
             <p>The homepage had discount codes and seasonal noise. I minimized the banner with my thumb and opened the account builder on <a class="affiliate-cta" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">instantfunding.com</a>. Sticky note from a shipping label, black pen:</p>
@@ -948,6 +949,7 @@ const articles = [
             3) split — 80%, ignore 90% add-ons for now<br>
             4) payout — read later, do not daydream</p>
             <p>Platforms are MT5, cTrader, Match-Trader. I have muscle memory in MT5 and no interest in learning a new order ticket under stress. Size came last. I kept circling $5,000 and $10,000 and talking myself out of both until I picked the smaller one. That is not humility. That is me knowing how I behave after two green days.</p>
+            <p>Before I closed the builder I scrolled once more for anything that looked like a hidden minimum trading days rule. There was not one on the Instant Funding path I was staring at. I put a tiny checkmark next to line 1 on the sticky, which felt ridiculous and also necessary.</p>
 
             <figure class="article-image product">
                 <img src="images/instantfunding/art-partner.webp" alt="Prop Hunt partner announcement featuring Instant Funding" width="400" height="500" loading="lazy">
@@ -957,6 +959,7 @@ const articles = [
             <h2>Add-ons can wait; the 5% lock cannot</h2>
             <p>PlusPoints, higher splits, extra toys—fine, later. The line that actually made me slow down was the smart drawdown bit: after you bank around 5% profit on the Instant Funding path, the max-loss behavior tightens in a way that is easy to skim past when you are excited. I read that paragraph twice. Then a third time with the sticky note under the screen so I would not "remember it wrong" tomorrow.</p>
             <p>I still trade small. I still flatten early when I feel myself performing for an imaginary examiner. The difference on Instant Funding is I am not also performing for a phase timer. That sounds minor until you have watched yourself revenge-trade because day nineteen of twenty-four was red.</p>
+            <p>Around midnight I almost messaged the Discord guy back with a thank-you. I did not. I sent myself an email with the sticky photo attached and the subject line "Lite / MT5 / read drawdown again." Future me opens emails. Future me ignores Discord.</p>
 
             <figure class="article-image product">
                 <img src="images/instantfunding/art-bitcoin.webp" alt="Stylized Bitcoin tokens from Instant Funding creative" width="480" height="587" loading="lazy">
@@ -965,6 +968,7 @@ const articles = [
 
             <h2>Where I landed</h2>
             <p>If you love multi-phase challenges, keep them. Some people get sharper under that pressure. I get stupid. For me, <a class="affiliate-link" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">Instant Funding</a> was useful because it removed the part of prop trading that had turned into homework.</p>
+            <p>The rice was cold by the time I finished. That felt like a normal night of research, which is the highest compliment I can give a prop site after a year of treating every checkout like a midterm.</p>
             <p>I am not going to pretend one website rewired my psychology. I will say this: on November 16 I finally compared accounts without opening a countdown spreadsheet first. If you are in that same mess, read the rules on <a class="affiliate-link affiliate-link--underline" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">their site</a> slower than the ads want you to, pick one mode, and leave the add-ons alone until the sticky note makes sense. When I needed the link again I just went back to <a class="affiliate-cta" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">Instant Funding</a> and started from the builder, not from Twitter.</p>
         `
     },
@@ -994,6 +998,7 @@ const articles = [
             <p>On their Instant Funding accounts, the first payout window is about fourteen days after your first trade. After that it settles into a weekly rhythm—request, place a new trade in the next cycle, wait another seven days. Their example is almost aggressively plain: trade January 1, first withdrawal around the 15th, then weekly if you keep trading. I typed that into Notes with real dates shifted to December so I would stop translating in my head.</p>
             <p>First trade Dec 4 → first payout window around Dec 18. If I request then and keep trading, next window around Dec 25. Seeing Christmas next to a payout line made me laugh once, then take it seriously. Holidays mess with people. Rules do not care.</p>
             <p>There is also the gate I almost missed in November: you generally need to lock in smart drawdown by reaching about 5% profit before payout talk is real. Not a motivational slogan. A condition. I highlighted it in yellow in Notes because yellow is what I use for "you will forget this when you are green."</p>
+            <p>I added one more line under the dates: "no screenshot until after a real request." Half the anxiety in this niche is performing for an audience that is not paying your fee. The Notes page stays private on purpose.</p>
 
             <figure class="article-image banner banner-campaign">
                 <img src="images/instantfunding/art-addons.webp" alt="Instant Funding add-ons visual with speed and funding icons" width="900" height="397" loading="lazy">
@@ -1003,10 +1008,12 @@ const articles = [
             <h2>I picked the platform before the fantasy balance</h2>
             <p>MT5 is still where my fingers go. Instant Funding also offers cTrader and Match-Trader. I did not demo-hop. Last year I "tried a new platform for a fresh start" and spent a week fat-fingering stops. Fresh starts are expensive.</p>
             <p>Scaling, on paper, doubles after 10% profit steps and can climb toward $1.28M on the flagship track. I ran one napkin version: $10,000 → $20,000 → $40,000 if I somehow stayed clean. Then I closed the napkin. Scaling is a story you earn; it is a terrible shopping reason. On <a class="affiliate-cta" href="https://link.collabglow.com/t/f5237Zubhf04BUWoXb_bM15G12mBWCC1D5Fi9F98awB_auUQl_bHqTPQQ_anX5bZ4cazSwh1XN_aC6ZvA_aGUkTUD3jwiJb5NI_aGS0Xpv_aTKVw?url=https%3A%2F%2Finstantfunding.com%2F" target="_blank" rel="noopener noreferrer sponsored">the account builder</a> I forced myself to select MT5 before I touched the size dropdown. Order of clicks matters when you are tired.</p>
+            <p>I also wrote "news trading: check before any CPI week" in smaller text. Not because I trade news—I do not—but because I have a habit of opening a chart "just to look" on release days and accidentally caring.</p>
 
             <h2>Add-ons after I can recite the rules</h2>
             <p>Base split sits around 80%. There is an add-on path toward 90%. PlusPoints for later purchases. Extra product lanes if you want more structure. I want them the way I want a new indicator—immediately, and for the wrong reason.</p>
             <p>Rule I wrote under the payout dates: no add-ons until I can explain max drawdown and the 5% lock out loud without looking at the site. I tested myself while walking to the kitchen. Failed once on the lock details. Opened the page again. Passed the second time, still did not buy the upgrade. Passing a quiz is not the same as needing a quiz.</p>
+            <p>Seasonal codes were still floating on the homepage. I copied one into Notes with a strike-through and the words "after rules." Discounts expire. Misread drawdown does not politely expire with them.</p>
 
             <figure class="article-image product">
                 <img src="images/instantfunding/art-plus.webp" alt="Instant Funding plus-sign product graphic" width="480" height="586" loading="lazy">
